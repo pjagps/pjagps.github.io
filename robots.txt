@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pjagps.github.io/sitemap.xml
